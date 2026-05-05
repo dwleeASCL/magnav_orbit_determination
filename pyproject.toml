@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mars-magnav-od"
+version = "0.1.0"
+description = "Reproducible Mars magnetic anomaly-aided orbit determination study"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pandas", "matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
